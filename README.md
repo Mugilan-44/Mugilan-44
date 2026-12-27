@@ -33,19 +33,45 @@ Frontend site for a home bakery.
 </tr>
 </table>
 
-## Android work
+## Experience at Prolync
 
-I’ve built three Android apps and packaged them as APKs for **point-of-sale billing**, **food delivery**, and **workforce management**.
+I build web and Android applications at Prolync in Chennai. My work spans user interfaces, backend APIs, data storage, and integrations for payments, shipping, authentication, and messaging.
+
+| Project area | My contribution |
+| --- | --- |
+| **Billing and inventory** | Built billing and inventory management applications end to end. Also built an Android point-of-sale billing app. |
+| **Commerce and marketplaces** | Built e-commerce projects for food and clothing, a matrimony application, and a food delivery Android app. |
+| **Booking systems** | Built a hall and room booking application and a full-stack tourism booking application. |
+| **Workforce and operations** | Built an Android workforce management app. Contributed to existing student workspace and construction management applications. |
+| **WordPress** | Worked on WordPress projects alongside custom web applications. |
+
+## Android applications
+
+I built and packaged three applications as Android APKs.
+
+| App | Purpose |
+| --- | --- |
+| **POS billing** | Point-of-sale billing on Android |
+| **Food delivery** | Food delivery workflows in a mobile app |
+| **Workforce management** | Workforce management for a company |
 
 ## Tools I work with
 
 | Area | Tools and technologies |
 | --- | --- |
-| Frontend | JavaScript, React, Tailwind CSS |
-| Backend and data | Node.js, REST APIs, MongoDB, MySQL, PostgreSQL |
-| Integrations | Razorpay, Shiprocket, Google Sign-In, SMTP, OTP verification, WhatsApp |
-| Platforms | Android, Cloudflare, WordPress |
+| **Languages and markup** | JavaScript, HTML, CSS |
+| **Frontend** | React, Tailwind CSS, responsive web interfaces |
+| **Backend and APIs** | Node.js, REST APIs, third-party API integrations |
+| **Databases** | MongoDB, MySQL, PostgreSQL |
+| **Mobile** | Android application development, APK packaging |
+| **Payments and shipping** | Razorpay for payments and Shiprocket for shipping |
+| **Authentication and messaging** | Google Sign-In, OTP verification, SMTP email, WhatsApp integration |
+| **Chatbots and NLP** | Chatbot integration, sentiment analysis in MindTrace AI |
+| **Infrastructure and CMS** | Cloudflare, WordPress |
 
 ## Education
 
-**Master of Computer Applications (MCA)** · Hindustan Institute of Technology and Science · 2026 · First Class with Distinction
+| Program | Institution | Result | Years |
+| --- | --- | --- | --- |
+| **Master of Computer Applications (MCA)** | Hindustan Institute of Technology and Science | First Class with Distinction | 2024–2026 |
+| **Undergraduate studies** | Hindustan College of Arts & Science | | 2021–2024 |
