@@ -2,7 +2,7 @@
 
 I build full-stack web applications and Android apps at Prolync in Chennai. My work includes billing and inventory systems, e-commerce and booking applications, and integrations for payments, shipping, authentication, and messaging.
 
-[LinkedIn](https://www.linkedin.com/in/mugilan18/) · [Portfolio repository](https://github.com/Mugilan-44/Portfolio)
+[Live portfolio](https://mugilan-44.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/mugilan18/) · [Portfolio repository](https://github.com/Mugilan-44/Portfolio)
 
 ## Selected projects
 
